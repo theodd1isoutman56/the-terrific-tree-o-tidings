@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+
+h1 {
+    color: gold;
+    font-size: 70px;
+    font-family: "Cinzel", serif;
+    text-align: center;
+    text-decoration: underline;
+
+}
+
+h2 {
+    font-size: 45px;
+    color: rgb(177, 132, 20);
+}
+
+
+p {
+    color: green;
+    text-decoration:underline dotted;
+}
+
+body {
+    color: rgb(175, 145, 105);
+    font-size: 30px;
+    font-family: "Cinzel", serif;
+    background: rgb(37, 23, 1);
+    text-align: center;
+    padding: 16px;
+    min-height: 100vh;
+
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeimage {
+    width: 750px;
+    height: auto;
+    display: block;
+    padding-bottom: 1
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%) scale(1.2);
+
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+#hangbutton {
+    background: tan;
+    color: black;
+    font-size: 22px;
+    border: 5px solid tan;
+    border-radius:8px;
+    font-family: "Cinzel", serif;
+}
