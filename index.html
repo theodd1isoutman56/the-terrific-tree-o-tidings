@@ -10,10 +10,39 @@
 <h1>The Terrific Tree o' Tidings !!!</h1>
 <h2>dont worry, he doesnt bite!</h2>
 <p id="count">0 messages !</p>
-<p id="hint" hidden>tap the TREE where you want your GIFT!</p>
-<div id="tree" class="placing">
-    <br>
+<p id="hint" hidden>tap the TREE where you wanna place ornament!</p>
 
+<dialog id="writebox">
+    <form id="form">
+        <h2>give me a note :)</h2>
+
+        <p>pick an ornament :3</p>
+        <div id="picker">
+        <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>   
+        <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
+        <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
+        </div>
+    
+        <label for="nameinput">yer name</label>
+        <input id="nameinput" name="name" type="text" maxlength="30" required>
+        <label for="messageinput">yer message</label>
+        <textarea id="messageinput" name="message" maxlength="200" rows="4" required></textarea>
+        <p class="note">everyone who visits this page can read your message 0_0</p>
+        <button type="submit">hang the ornament?</button>
+        <button type="button" id="formcancel" class="outline">cancel</button>
+
+
+    </form>
+</dialog>
+<dialog id="readbox">
+    <img id="readornament" alt="" width="80">
+    <p id="readmessage"></p>
+    <p id="readname" class="note"></p>
+    <button id = "closebutton" class="outline">close x_x</button>
+</dialog>
+
+<div id="tree">
+<div id='honkk'></div>
 <img id="treeimage" src="tree.png" alt="nicholas">
 </div>
 
@@ -21,6 +50,14 @@
 
 <button id="hangbutton">leave me an ornament :P</button>
 <button id="cancelbutton" class="outline" hidden>cancel ;-;</button>
-    </body>
+    
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="script.js"></script>
+
+
+
+</body>
 </html>
 

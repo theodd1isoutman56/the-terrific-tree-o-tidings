@@ -35,6 +35,7 @@ body {
     text-align: center;
     padding: 16px;
     min-height: 100vh;
+background-image: url("https://www.transparenttextures.com/patterns/argyle.png");
 
 }
 
@@ -48,10 +49,10 @@ body {
     width: 750px;
     height: auto;
     display: block;
-    padding-bottom: 1
+    padding-bottom: 20px;
 }
 
-#tree.placing {
+#tree {
     outline: 3px dashed gold;
 }
 
@@ -62,7 +63,7 @@ body {
 
 .gift {
     position: absolute;
-    width: 10%;
+    width: 4%;
     transform: translate(-50%, -50%) scale(1.2);
 
 }
@@ -83,4 +84,84 @@ body {
     border: 5px solid tan;
     border-radius:8px;
     font-family: "Cinzel", serif;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px 18px;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 85px;
+    height: 85px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 128px;
+    cursor: pointer;
+}
+
+
+#picker input:checked + img {
+    border-color: tan;
+    background: #e5f3e9;
+}
+
+dialog {
+    border-radius: 128px;
+    background: rgb(233, 215, 191);
+    font-family: "Cinzel", serif;
+    border-color: tan;
+}
+
+textarea {
+    border-radius: 8px;
+    border-width: 4px;
+    background: tan;
+    font-family: "Cinzel", serif;
+    border-color: tan;
+}
+
+input {
+    border-radius: 8px;
+    border-width: 4px;
+    background: tan;
+    font-family: "Cinzel", serif;
+    border-color: tan;
+}
+
+button {
+    border-radius: 8px;
+    border-width: 4px;
+    background: tan;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+#honkk {
+    position: absolute;
+    top: 58%;
+    left: 21%;
+    width: 7%;
+    height: 7%;
+    opacity: 0.5;
+    cursor: pointer;
 }
