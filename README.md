@@ -10,6 +10,8 @@ Hello! This is my Advent Day 7 Submission!!! colormytree website
 
 -- Making this project would NOT have been possible without the amazing guide given over by the Advent people, so thanks alot!!
 
+-- Can be accessed through the github pages deployment at https://theodd1isoutman56.github.io/the-terrific-tree-o-tidings/
+
 
 ## What i've made different
 The things i've made different in this project is first of all, the art! 
